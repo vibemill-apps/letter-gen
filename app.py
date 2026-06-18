@@ -241,3 +241,4 @@ with gr.Blocks(title="LetterCraft — Advocate with AI", theme=gr.themes.Soft())
 if __name__ == "__main__":
     demo.launch()
 # tweak
+# works
